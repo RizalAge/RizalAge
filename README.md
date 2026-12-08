@@ -3,19 +3,19 @@
 </h1>
 
 ```bash
-izall@github:~$ cat about.txt
+ABOUT ME
 ```
 
 ```yaml
-name:      IZALL
-role:      Web Developer
-education: Informatics Engineering @ Universitas Teknologi Bandung
-focus:     Web development, POS systems, mobile backend
-learning:  REST API for the Pjajan mobile app
+name      :IZALL
+role      :Web Developer
+education :Informatics Engineering @ Universitas Teknologi Bandung
+focus     :Web development, POS systems, Mobile backend
+learning  :REST API for the Pjajan mobile app
 ```
 
 ```bash
-izall@github:~$ ls ./stack
+STACK
 ```
 
 <p>
@@ -25,7 +25,7 @@ izall@github:~$ ls ./stack
 `PHP` `Blade` `JavaScript` `Kotlin` `SQL` `Swagger` `Postman` `VS Code` `Antigravity`
 
 ```bash
-izall@github:~$ ls ./projects
+MY PROJECTS
 ```
 
 | Project | Description |
@@ -34,8 +34,12 @@ izall@github:~$ ls ./projects
 | ⏰ **INGETin** | Manage all your activities without missing a thing. |
 
 ```bash
-izall@github:~$ ./stats.sh
+STATS
 ```
+
+<p align="center">
+  <img src="./profile-summary-card-output/gotham/0-profile-details.svg" alt="Profile Details" />
+</p>
 
 <p align="center">
   <img src="./profile-summary-card-output/gotham/3-stats.svg" alt="GitHub Stats" />
@@ -47,7 +51,7 @@ izall@github:~$ ./stats.sh
 </p>
 
 ```bash
-izall@github:~$ ./contributions --3d
+MY CONTRIBUTIONS
 ```
 
 <p align="center">
@@ -55,11 +59,11 @@ izall@github:~$ ./contributions --3d
 </p>
 
 ```bash
-izall@github:~$ contact --list
+FOLLOW ME ON INSTA
 ```
 
 [![Instagram](https://img.shields.io/badge/Instagram-rzlage__-000000?style=for-the-badge&logo=instagram&logoColor=00FF41)](https://instagram.com/rzlage_)
 
 ```bash
-izall@github:~$ echo "Keep shipping." && exit
+THANKS
 ```
