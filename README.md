@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&multiline=true&repeat=false&width=600&height=140&lines=%24+whoami;IZALL+%7C+Web+Developer;%24+cat+status.txt;Building+Pjajan+%26+INGETin" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&multiline=true&repeat=false&width=600&height=90&lines=IZALL+%7C+Web+Developer;Building+Pjajan+%26+INGETin" alt="Typing SVG" />
 </h1>
 
 ```bash
@@ -47,6 +47,14 @@ izall@github:~$ ./stats.sh
 </p>
 
 ```bash
+izall@github:~$ ./contributions --3d
+```
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contributions" />
+</p>
+
+```bash
 izall@github:~$ contact --list
 ```
 
@@ -54,3 +62,4 @@ izall@github:~$ contact --list
 
 ```bash
 izall@github:~$ echo "Keep shipping." && exit
+```
