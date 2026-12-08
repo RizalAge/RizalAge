@@ -38,8 +38,8 @@ izall@github:~$ ./stats.sh
 ```
 
 <p align="center">
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" />
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top Languages by Commit" />
+  <img src="./profile-summary-card-output/gotham/3-stats.svg" alt="GitHub Stats" />
+  <img src="./profile-summary-card-output/gotham/2-most-commit-language.svg" alt="Top Languages by Commit" />
 </p>
 
 <p align="center">
