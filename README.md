@@ -37,12 +37,12 @@ izall@github:~$ ls ./projects
 izall@github:~$ ./stats.sh
 ```
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RizalAge&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RizalAge&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9" />
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top Languages by Commit" />
 </p>
 
-<p>
+<p align="center">
   <img src="https://streak-stats.demolab.com/?user=RizalAge&theme=dark&hide_border=true&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41" />
 </p>
 
