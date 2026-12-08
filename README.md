@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1500&color=00FF41&center=true&vCenter=true&multiline=true&width=600&height=90&lines=IZALL+%7C+Web+Developer;Building+Pjajan+%26+INGETin" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1200&pause=0&color=00FF41&center=true&vCenter=true&multiline=true&width=600&height=90&lines=IZALL+%7C+Web+Developer;Building+Pjajan+%26+INGETin" alt="Typing SVG" />
 </h1>
 
 ```bash
